@@ -11,4 +11,6 @@
 
 ![](https://i.imgur.com/xpgRFxy.png)
 
-5. Em breve
+5. Configurar credencial AWS o cmd: `aws configure --profile personal`
+
+6. 
