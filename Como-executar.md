@@ -1,0 +1,14 @@
+# Como executar
+
+1. Instalar o AWS CLI: https://s3.amazonaws.com/aws-cli/AWSCLI64.msi
+
+2. Instalar o node 8: https://nodejs.org/dist/latest-v8.x/win-x64/node.exe
+
+3. Criar uma conta na AWS: https://portal.aws.amazon.com/billing/signup
+
+4. Adicionar o ID da conta AWS em uma variável de ambiente. Rodar como administrador no cmd: 
+`setx AWS_ACCOUNT_PERSONAL <ID DA CONTA>`
+
+![](https://i.imgur.com/xpgRFxy.png)
+
+5. Em breve
