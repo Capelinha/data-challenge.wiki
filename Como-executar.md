@@ -11,6 +11,8 @@
 
 ![](https://i.imgur.com/xpgRFxy.png)
 
-5. Configurar credencial AWS o cmd: `aws configure --profile personal`
+5. Criar uma credencial de acesso programático no Amazon IAM.
 
-6. 
+6. Configurar credencial AWS o cmd: `aws configure --profile personal`.
+
+7. Criar os seguintes buckets no Amazon S3: `am-resources-bucket-dev` e `am-serverless-bucket-dev`.
