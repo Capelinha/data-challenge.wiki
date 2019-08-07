@@ -4,7 +4,9 @@
 
 2. Instalar o node 8: https://nodejs.org/dist/latest-v8.x/win-x64/node.exe
 
-3. Criar uma conta na AWS: https://portal.aws.amazon.com/billing/signup
+3 Instalar o framework serverles: `npm i -g serverless`
+
+3. Criar uma conta na AWS. Rodar como administrador no cmd: https://portal.aws.amazon.com/billing/signup
 
 4. Adicionar o ID da conta AWS em uma variável de ambiente. Rodar como administrador no cmd: 
 `setx AWS_ACCOUNT_PERSONAL <ID DA CONTA>`
