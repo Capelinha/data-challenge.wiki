@@ -41,5 +41,5 @@ Next e Finish
 
 ![](https://i.imgur.com/2Sb2Z5E.png)
 
-10. Entrar na pasta serverless, abrir o cmd e digitar `npm run deploy`
+10. Entrar na pasta serverless, abrir o cmd e digitar `npm run deploy` (provavelmente encontrará erro)
 
