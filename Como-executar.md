@@ -13,6 +13,18 @@
 
 5. Criar uma credencial de acesso programático no Amazon IAM.
 
+![](https://i.imgur.com/GM1T3uf.png)
+
+![](https://i.imgur.com/yHi48Ue.png)
+
+![](https://i.imgur.com/zD4oxdb.png)
+
+![](https://i.imgur.com/7QpwhTy.png)
+
+Next e Finish
+
+![](https://i.imgur.com/w7JQ8sF.png)
+
 6. Configurar credencial AWS o cmd: `aws configure --profile personal`.
 
 7. Criar os seguintes buckets no Amazon S3: `am-resources-bucket-dev` e `am-serverless-bucket-dev`.
