@@ -27,4 +27,17 @@ Next e Finish
 
 6. Configurar credencial AWS o cmd: `aws configure --profile personal`.
 
+![](https://i.imgur.com/z8AxfNq.png)
+
 7. Criar os seguintes buckets no Amazon S3: `am-resources-bucket-dev` e `am-serverless-bucket-dev`.
+
+![](https://i.imgur.com/bueU27v.png)
+
+8. Clonar este repositório
+
+9. Entrar na pasta resources, abrir o cmd e digitar `npm run deploy`
+
+![](https://i.imgur.com/2Sb2Z5E.png)
+
+10. Entrar na pasta serverless, abrir o cmd e digitar `npm run deploy`
+
