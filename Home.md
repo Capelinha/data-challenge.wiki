@@ -1,3 +1,6 @@
+# API
+[Documentação da API](https://app.swaggerhub.com/apis-docs/Capelinha/data-challenge/1.0.0#)
+
 # Finalidade
 Este documento fornece uma visão arquitetural abrangente do desafio “data-challenge”, usando diversas visões de arquitetura para representar diferentes características do sistema. Assim como define e registra as decisões arquiteturais significativas tomadas em relação ao sistema.
 
