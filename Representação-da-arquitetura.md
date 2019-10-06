@@ -14,7 +14,7 @@ A escolha do selenium se deve ao fato de que em algumas das páginas a execuçã
 A extração dos dados será realizada por um conjunto de funções Lambda da AWS.  Cada portal a ser acessado terá uma função lambda associada. Uma função lambda é um serviço da computação sem servidor que executa códigos em resposta a eventos. 
  Os dados serão salvos em tabelas do DynamoDB. O DynamoDB é um serviço de banco de dados não relacional orientado a chave-valor ou a documentos totalmente gerenciado pela Amazon.
 
-![](https://i.imgur.com/yipmLI6.png)
+![](https://i.imgur.com/0am3xoO.jpg)
 
 O processo de scrape começa por uma chamada HTTP no recurso da API responsável por cadastrar uma nova pessoa. A função lambda responsável pelo cadastro salva os dados em uma tabela de pessoas e publica uma mensagem em um tópico SNS. 
 O SNS também é um serviço da AWS que se encarrega do envio de mensagens  do tipo “Muitos para Muitos” onde ao publicar uma mensagem em um tópico, todos os assinantes do tópico recebem a mensagem.
